@@ -1,90 +1,219 @@
 <!doctype html>
-<html lang="de" class="scroll-smooth">
+<html lang="de">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>In Memoriam Dr. iur. Nikolaus Pfander (1940 – 2026)</title>
-    <meta
-      name="description"
-      content="Würdevolle Gedenkseite zum Andenken an Dr. iur. Nikolaus Pfander (28. September 1940 – 24. September 2026) – Jurist, Autor und Wiedererbauer von Schloss Hohenholz."
-    />
-    <meta property="og:title" content="In Memoriam Dr. iur. Nikolaus Pfander (1940 – 2026)" />
-    <meta
-      property="og:description"
-      content="Gedenkseite für Dr. iur. Nikolaus Pfander – Lebensweg, literarisches Werk, Schloss Hohenholz und Erinnerungen."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="assets/index-CDz9ZGYi.js"></script>
-    <link rel="stylesheet" crossorigin href="assets/index-C0tBqFqz.css" />
+    <style>
+      :root {
+        --bg: #f7f4ee;
+        --paper: #fffdf9;
+        --ink: #1c1e21;
+        --muted: #5c626b;
+        --accent: #1a2738;
+        --border: #e2dcd0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 48px 20px 80px;
+      }
+      header {
+        text-align: center;
+        padding-bottom: 36px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 40px;
+      }
+      h1 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 600;
+        margin: 0 0 8px;
+        color: var(--accent);
+      }
+      .subtitle {
+        color: var(--muted);
+        margin: 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+        gap: 24px;
+      }
+      figure {
+        margin: 0;
+        background: var(--paper);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        overflow: hidden;
+      }
+      .img-box {
+        position: relative;
+        aspect-ratio: 4 / 3;
+        background: #ece7dc;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .img-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .img-box.missing img {
+        display: none;
+      }
+      .missing-msg {
+        display: none;
+        padding: 12px;
+        font-size: 12px;
+        color: #7a271a;
+        text-align: center;
+        word-break: break-all;
+      }
+      .img-box.missing .missing-msg {
+        display: block;
+      }
+      figcaption {
+        padding: 12px 14px;
+        font-size: 14px;
+        color: var(--ink);
+      }
+    </style>
   </head>
-  <body class="bg-[#F7F4EE] text-[#1C1E21] antialiased selection:bg-[#1A2738] selection:text-[#F7F4EE]">
-    <div id="root"></div>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>In Memoriam Dr. iur. Nikolaus Pfander</h1>
+        <p class="subtitle">28. September 1940 – 24. September 2026</p>
+      </header>
+
+      <main class="grid">
+        <!-- Einfach bei jedem Bild src="assets/DEIN-DATEINAME.jpg" anpassen -->
+        <figure>
+          <div class="img-box">
+            <img src="assets/BILD_01_PORTAIT_75.jpg" alt="Porträt von Dr. iur. Heinrich Nikolaus Pfander im Alter von ca. 75 Jahren" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-01.jpg</code></div>
+          </div>
+          <figcaption>Porträt von Dr. iur. Heinrich Nikolaus Pfander im Alter von ca. 75 Jahren</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-02.jpg" alt="Hochzeitsfoto von Heinrich und Hannelore Pfander im Freien" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-02.jpg</code></div>
+          </div>
+          <figcaption>Hochzeitsfoto von Heinrich und Hannelore Pfander im Freien</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-03.jpg" alt="Gutshaus Hohenholz hinter Bäumen und Zaun" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-03.jpg</code></div>
+          </div>
+          <figcaption>Gutshaus Hohenholz hinter Bäumen und Zaun</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-04.jpg" alt="Glasow bei Hohenholz, Kirche und Schule" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-04.jpg</code></div>
+          </div>
+          <figcaption>Glasow bei Hohenholz, Kirche und Schule</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-05.jpg" alt="Historische Schwarz-Weiß-Aufnahme in einer Corpskappe mit Studenten" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-05.jpg</code></div>
+          </div>
+          <figcaption>Historische Schwarz-Weiß-Aufnahme in einer Corpskappe mit Studenten</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-06.jpg" alt="Familienfoto in Taiwan" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-06.jpg</code></div>
+          </div>
+          <figcaption>Familienfoto in Taiwan</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-07.jpg" alt="Fahrt in der Wildwasserbahn im Hansaland (Hansapark)" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-07.jpg</code></div>
+          </div>
+          <figcaption>Fahrt in der Wildwasserbahn im Hansaland (Hansapark)</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-08.jpg" alt="Aufnahme im Freien mit Bruder und Begleiterin" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-08.jpg</code></div>
+          </div>
+          <figcaption>Aufnahme im Freien mit Bruder und Begleiterin</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-09.jpg" alt="Schwarz-Weiß-Porträt mit Pfeife und Jackett" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-09.jpg</code></div>
+          </div>
+          <figcaption>Schwarz-Weiß-Porträt mit Pfeife und Jackett</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-10.jpg" alt="Historische Schwarz-Weiß-Aufnahme mit Skateboards" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-10.jpg</code></div>
+          </div>
+          <figcaption>Historische Schwarz-Weiß-Aufnahme mit Skateboards</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-11.jpg" alt="Lächelndes Porträt im gelben Pullover" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-11.jpg</code></div>
+          </div>
+          <figcaption>Lächelndes Porträt im gelben Pullover</figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="assets/bild-12.jpg" alt="Aufnahme in Hohenholz vor der Fassade mit dunkler Tür und Wagen" />
+            <div class="missing-msg">Nicht gefunden: <code>assets/bild-12.jpg</code></div>
+          </div>
+          <figcaption>Aufnahme in Hohenholz vor der Fassade mit dunkler Tür und Wagen</figcaption>
+        </figure>
+      </main>
+    </div>
 
     <script>
-      (function () {
-        // =========================================================================
-        // HIER DEINE EXAKTEN DATEINAMEN AUS DEM ASSETS-ORDNER EINTRAGEN:
-        // Links steht das Erkennungswort aus der Seite, rechts dein Dateiname.
-        // =========================================================================
-        const BILDER_ZUORDNUNG = [
-          { suchbegriff: "Alter von ca. 75 Jahren",      datei: "assets/Im_Alter_von_ca_75_65a81caa_pPOi.jpg" },
-          { suchbegriff: "Hochzeitsfoto",                datei: "assets/BILD_02_HOCHZEIT.jpg" },
-          { suchbegriff: "hinter Bäumen und Zaun",       datei: "assets/BILD_03_GUTSHAUS_BAEUME.jpg" },
-          { suchbegriff: "Glasow bei Hohenholz",         datei: "assets/BILD_04_GLASOW_KIRCHE.jpg" },
-          { suchbegriff: "Corpsstudenten",               datei: "assets/BILD_05_CORPSSTUDENTEN.jpg" },
-          { suchbegriff: "Taiwan",                       datei: "assets/BILD_06_TAIWAN.jpg" },
-          { suchbegriff: "Wildwasserbahn",               datei: "assets/BILD_07_HANSAPARK.jpg" },
-          { suchbegriff: "Frisur mit Bruder",            datei: "assets/BILD_08_BRUDER_BEGLEITERIN.jpg" },
-          { suchbegriff: "Pfeife",                       datei: "assets/BILD_09_PFEIFE.jpg" },
-          { suchbegriff: "Skateboards",                  datei: "assets/BILD_10_SKATEBOARDS.jpg" },
-          { suchbegriff: "gelben Pullover",              datei: "assets/BILD_11_GELBER_PULLOVER.jpg" },
-          { suchbegriff: "dunkler Tür und Wagen",        datei: "assets/BILD_12_VOR_DEM_GUTSHAUS.jpg" }
-        ];
-
-        function replacePlaceholders() {
-          document.querySelectorAll('[role="img"]').forEach(function (box) {
-            if (box.dataset.imgReplaced) return;
-
-            const volltext = (box.getAttribute("aria-label") || "") + " " + (box.textContent || "");
-
-            const treffer = BILDER_ZUORDNUNG.find(function (eintrag) {
-              return volltext.includes(eintrag.suchbegriff);
-            });
-
-            if (treffer) {
-              box.dataset.imgReplaced = "true";
-              const altText = box.getAttribute("aria-label") || treffer.suchbegriff;
-
-              box.innerHTML = "";
-              box.classList.remove("p-6", "p-4", "p-8", "flex", "flex-col", "items-center", "justify-center");
-              box.style.overflow = "hidden";
-              box.style.padding = "0";
-
-              const img = document.createElement("img");
-              img.src = treffer.datei;
-              img.alt = altText;
-              img.style.width = "100%";
-              img.style.height = "100%";
-              img.style.objectFit = "cover";
-              img.style.display = "block";
-
-              box.appendChild(img);
-            }
-          });
-        }
-
-        const observer = new MutationObserver(replacePlaceholders);
-        observer.observe(document.documentElement, { childList: true, subtree: true });
-        window.addEventListener("load", replacePlaceholders);
-        setInterval(replacePlaceholders, 400);
-      })();
+      document.querySelectorAll(".img-box img").forEach((img) => {
+        const box = img.closest(".img-box");
+        const msg = box.querySelector(".missing-msg code");
+        if (msg) msg.textContent = img.getAttribute("src");
+        img.addEventListener("error", () => box.classList.add("missing"));
+        img.addEventListener("load", () => box.classList.remove("missing"));
+      });
     </script>
   </body>
 </html>
