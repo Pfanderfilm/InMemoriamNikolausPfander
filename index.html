@@ -1,146 +1,120 @@
-<!doctype html>
-<html lang="de" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>In Memoriam Dr. iur. Nikolaus Pfander (1940 – 2026)</title>
-    <meta
-      name="description"
-      content="Würdevolle Gedenkseite zum Andenken an Dr. iur. Nikolaus Pfander (28. September 1940 – 24. September 2026) – Jurist, Autor und Wiedererbauer von Schloss Hohenholz."
-    />
-    <meta property="og:title" content="In Memoriam Dr. iur. Nikolaus Pfander (1940 – 2026)" />
-    <meta
-      property="og:description"
-      content="Gedenkseite für Dr. iur. Nikolaus Pfander – Lebensweg, literarisches Werk, Schloss Hohenholz und Erinnerungen."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <script type="module" crossorigin src="assets/index-CDz9ZGYi.js"></script>
-    <link rel="stylesheet" crossorigin href="assets/index-C0tBqFqz.css" />
-  </head>
-  <body class="bg-[#F7F4EE] text-[#1C1E21] antialiased selection:bg-[#1A2738] selection:text-[#F7F4EE]">
-    <div id="root"></div>
+<div class="space-y-6 my-6">
 
-    <script>
-      (function () {
-        const tried = new WeakSet();
+  <!-- 1 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/Im_Alter_von_ca_75_65a81caa_pPOi.jpeg" alt="Porträt von Dr. iur. Heinrich Nikolaus Pfander im Alter von ca. 75 Jahren" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Dr. iur. Heinrich Nikolaus Pfander</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Porträt im Alter von ca. 75 Jahren</div>
+    </figcaption>
+  </figure>
 
-        function extractBaseName(src) {
-          if (!src) return null;
-          const clean = src.split("?")[0].split("#")[0];
-          const parts = clean.split("/");
-          return parts[parts.length - 1] || null;
-        }
+  <!-- 2 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/Hochzeit_b6aea0dc_pPOi.jpeg" alt="Hochzeitsfoto von Heinrich und Hannelore Pfander im Freien" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Hochzeit</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Heinrich und Hannelore Pfander</div>
+    </figcaption>
+  </figure>
 
-        function buildCandidates(filename) {
-          const dotIdx = filename.lastIndexOf(".");
-          const namePart = dotIdx > 0 ? filename.slice(0, dotIdx) : filename;
-          const extPart = dotIdx > 0 ? filename.slice(dotIdx) : "";
+  <!-- 3 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/hohenholz_gutshaus_pPOi.jpg" alt="Gutshaus Hohenholz hinter Bäumen und Zaun" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Gutshaus Hohenholz</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Ansicht des Gutshauses in Hohenholz</div>
+    </figcaption>
+  </figure>
 
-          // Falls Vite einen Hash wie "-AbC123xy" angehängt hat, auch ohne diesen testen
-          const withoutHash = namePart.replace(/-[A-Za-z0-9_-]{6,}$/, "");
+  <!-- 4 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/hohenholz_historisch_1916_pPOi.jpg" alt="Historische Ansichtskarte Glasow bei Hohenholz (Pomm.), Kreis Randow: Pfarrhaus und Kirche sowie Schule" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Glasow bei Hohenholz (Kreis Randow), historisch</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Pfarrhaus und Kirche (oben) sowie Schule (unten)</div>
+    </figcaption>
+  </figure>
 
-          const rawVariants = [
-            `assets/${filename}`,
-            `assets/${filename.toLowerCase()}`,
-            `assets/${withoutHash}${extPart}`,
-            `assets/${withoutHash.toLowerCase()}${extPart.toLowerCase()}`
-          ];
+  <!-- 5 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/Corpskneipe_1__df92ae0f_pPOi.jpeg" alt="Historische Schwarz-Weiß-Aufnahme in einer Corpskneipe mit Studentenmützen und Couleur" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Corpskneipe</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Historische Aufnahme aus Studienzeiten</div>
+    </figcaption>
+  </figure>
 
-          return [...new Set(rawVariants)];
-        }
+  <!-- 6 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/Familie_in_Taiwan_7706a815_pPOi.jpeg" alt="Familienfoto in Taiwan mit Eltern und beiden Söhnen" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Familie in Taiwan</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Familienaufnahme in Taiwan</div>
+    </figcaption>
+  </figure>
 
-        function tryNextCandidate(img, candidates, index) {
-          if (index >= candidates.length) return;
-          const nextSrc = candidates[index];
-          if (img.getAttribute("src") === nextSrc) {
-            tryNextCandidate(img, candidates, index + 1);
-            return;
-          }
-          img.addEventListener(
-            "error",
-            function onErr() {
-              tryNextCandidate(img, candidates, index + 1);
-            },
-            { once: true }
-          );
-          img.src = nextSrc;
-        }
+  <!-- 7 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/Hansapark_69b280e6_pPOi.jpg" alt="Fahrt in der Wildwasserbahn im Hansaland (Hansapark)" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Hansapark</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Fahrt in der Wildwasserbahn im Hansaland</div>
+    </figcaption>
+  </figure>
 
-        function handleBrokenImage(img) {
-          if (!img || img.tagName !== "IMG") return;
-          if (tried.has(img)) return;
+  <!-- 8 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/Mit_Bruder_e760a453_pPOi.jpeg" alt="Aufnahme im Freien mit Bruder und Begleitern" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Mit Bruder</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Aufnahme im Freien mit Bruder</div>
+    </figcaption>
+  </figure>
 
-          const currentSrc = img.getAttribute("src") || img.currentSrc || "";
-          if (!currentSrc || currentSrc.startsWith("data:") || currentSrc.startsWith("blob:")) {
-            return;
-          }
+  <!-- 9 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/mit_Pfeife_4ebed76e_pPOi.jpg" alt="Schwarz-Weiß-Porträt mit Pfeife und Jackett" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Mit Pfeife</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Porträt mit Pfeife</div>
+    </figcaption>
+  </figure>
 
-          const filename = extractBaseName(currentSrc);
-          if (!filename) return;
+  <!-- 10 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/Pfandersport_4cc0b72e_pPOi.jpeg" alt="Historische Schwarz-Weiß-Aufnahme mit Skateboardern" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Pfander Sport</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Historische Aufnahme mit Skateboards</div>
+    </figcaption>
+  </figure>
 
-          tried.add(img);
-          const candidates = buildCandidates(filename);
-          tryNextCandidate(img, candidates, 0);
-        }
+  <!-- 11 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/WhatsApp_Image_2026-11-27_at_07.10.46_063ba17a_pPOi.jpeg" alt="Lächelndes Porträt im gelben Pullover über gestreiftem Hemd" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">Porträt</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Aufnahme im gelben Pullover</div>
+    </figcaption>
+  </figure>
 
-        document.addEventListener(
-          "error",
-          function (event) {
-            const target = event.target;
-            if (target && target.tagName === "IMG") {
-              handleBrokenImage(target);
-            }
-          },
-          true
-        );
+  <!-- 12 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/In_Hohenholz_c10cebfd_pPOi.jpg" alt="Aufnahme in Hohenholz vor der Fassade mit dunkler Tür und Wagen im Vordergrund" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">In Hohenholz</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Vor dem Gebäude in Hohenholz</div>
+    </figcaption>
+  </figure>
 
-        const observer = new MutationObserver(function (mutations) {
-          for (const mutation of mutations) {
-            if (mutation.type === "attributes" && mutation.attributeName === "src") {
-              const img = mutation.target;
-              if (img && img.tagName === "IMG" && img.complete && img.naturalWidth === 0) {
-                handleBrokenImage(img);
-              }
-            }
-            for (const node of mutation.addedNodes) {
-              if (node.nodeType !== 1) continue;
-              if (node.tagName === "IMG") {
-                if (node.complete && node.naturalWidth === 0) {
-                  handleBrokenImage(node);
-                }
-              } else if (node.querySelectorAll) {
-                node.querySelectorAll("img").forEach(function (img) {
-                  if (img.complete && img.naturalWidth === 0) {
-                    handleBrokenImage(img);
-                  }
-                });
-              }
-            }
-          }
-        });
+  <!-- 13 -->
+  <figure class="bg-[#FEFAE0] border border-[#DCCCA2] p-4 rounded-lg text-center">
+    <img src="assets/In_Hohenholz_Interview_aa781385_pPOi.jpg" alt="Aufnahme mit Hut und blau gestreiftem Hemd vor dem Gutshaus Hohenholz" class="max-h-[60vh] w-auto mx-auto object-contain rounded" />
+    <figcaption class="mt-3">
+      <div class="font-serif text-base text-[#1C1E21]">In Hohenholz (Interview)</div>
+      <div class="text-xs text-[#6C6F75] mt-1">Vor dem Gutshaus Hohenholz mit Hut</div>
+    </figcaption>
+  </figure>
 
-        observer.observe(document.documentElement, {
-          childList: true,
-          subtree: true,
-          attributes: true,
-          attributeFilter: ["src"]
-        });
-
-        window.addEventListener("load", function () {
-          document.querySelectorAll("img").forEach(function (img) {
-            if (img.complete && img.naturalWidth === 0) {
-              handleBrokenImage(img);
-            }
-          });
-        });
-      })();
-    </script>
-  </body>
-</html>
+</div>
