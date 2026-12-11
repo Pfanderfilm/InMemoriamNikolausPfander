@@ -22,9 +22,125 @@
       rel="stylesheet"
     />
     <script type="module" crossorigin src="assets/index-CDz9ZGYi.js"></script>
-    <link rel="stylesheet" crossorigin href="assets/index-C0tBqFqz.css">
+    <link rel="stylesheet" crossorigin href="assets/index-C0tBqFqz.css" />
   </head>
   <body class="bg-[#F7F4EE] text-[#1C1E21] antialiased selection:bg-[#1A2738] selection:text-[#F7F4EE]">
     <div id="root"></div>
+
+    <script>
+      (function () {
+        const tried = new WeakSet();
+
+        function extractBaseName(src) {
+          if (!src) return null;
+          const clean = src.split("?")[0].split("#")[0];
+          const parts = clean.split("/");
+          return parts[parts.length - 1] || null;
+        }
+
+        function buildCandidates(filename) {
+          const dotIdx = filename.lastIndexOf(".");
+          const namePart = dotIdx > 0 ? filename.slice(0, dotIdx) : filename;
+          const extPart = dotIdx > 0 ? filename.slice(dotIdx) : "";
+
+          // Falls Vite einen Hash wie "-AbC123xy" angehängt hat, auch ohne diesen testen
+          const withoutHash = namePart.replace(/-[A-Za-z0-9_-]{6,}$/, "");
+
+          const rawVariants = [
+            `assets/${filename}`,
+            `assets/${filename.toLowerCase()}`,
+            `assets/${withoutHash}${extPart}`,
+            `assets/${withoutHash.toLowerCase()}${extPart.toLowerCase()}`
+          ];
+
+          return [...new Set(rawVariants)];
+        }
+
+        function tryNextCandidate(img, candidates, index) {
+          if (index >= candidates.length) return;
+          const nextSrc = candidates[index];
+          if (img.getAttribute("src") === nextSrc) {
+            tryNextCandidate(img, candidates, index + 1);
+            return;
+          }
+          img.addEventListener(
+            "error",
+            function onErr() {
+              tryNextCandidate(img, candidates, index + 1);
+            },
+            { once: true }
+          );
+          img.src = nextSrc;
+        }
+
+        function handleBrokenImage(img) {
+          if (!img || img.tagName !== "IMG") return;
+          if (tried.has(img)) return;
+
+          const currentSrc = img.getAttribute("src") || img.currentSrc || "";
+          if (!currentSrc || currentSrc.startsWith("data:") || currentSrc.startsWith("blob:")) {
+            return;
+          }
+
+          const filename = extractBaseName(currentSrc);
+          if (!filename) return;
+
+          tried.add(img);
+          const candidates = buildCandidates(filename);
+          tryNextCandidate(img, candidates, 0);
+        }
+
+        document.addEventListener(
+          "error",
+          function (event) {
+            const target = event.target;
+            if (target && target.tagName === "IMG") {
+              handleBrokenImage(target);
+            }
+          },
+          true
+        );
+
+        const observer = new MutationObserver(function (mutations) {
+          for (const mutation of mutations) {
+            if (mutation.type === "attributes" && mutation.attributeName === "src") {
+              const img = mutation.target;
+              if (img && img.tagName === "IMG" && img.complete && img.naturalWidth === 0) {
+                handleBrokenImage(img);
+              }
+            }
+            for (const node of mutation.addedNodes) {
+              if (node.nodeType !== 1) continue;
+              if (node.tagName === "IMG") {
+                if (node.complete && node.naturalWidth === 0) {
+                  handleBrokenImage(node);
+                }
+              } else if (node.querySelectorAll) {
+                node.querySelectorAll("img").forEach(function (img) {
+                  if (img.complete && img.naturalWidth === 0) {
+                    handleBrokenImage(img);
+                  }
+                });
+              }
+            }
+          }
+        });
+
+        observer.observe(document.documentElement, {
+          childList: true,
+          subtree: true,
+          attributes: true,
+          attributeFilter: ["src"]
+        });
+
+        window.addEventListener("load", function () {
+          document.querySelectorAll("img").forEach(function (img) {
+            if (img.complete && img.naturalWidth === 0) {
+              handleBrokenImage(img);
+            }
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
